@@ -1,7 +1,7 @@
 /* PCI Offline PWA Service Worker (GitHub Pages subpath safe) */
 "use strict";
 
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const SHELL_CACHE = "pci-shell-" + CACHE_VERSION;
 const PHOTO_CACHE = "pci-photos-" + CACHE_VERSION;
 const VALID_CACHES = new Set([SHELL_CACHE, PHOTO_CACHE]);
